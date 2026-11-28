@@ -1,1 +1,1 @@
-server = centos
+Server = Ubuntu
